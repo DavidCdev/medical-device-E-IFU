@@ -1,0 +1,28 @@
+{
+  "ifus": [
+    {
+      "gtin": "01234567890123",
+      "serial": "ABC123",
+      "languages": ["en", "es", "de"],
+      "file": "ifu-01234567890123-ABC123.pdf"
+    },
+    {
+      "gtin": "01234567890123",
+      "serial": "*",
+      "languages": ["en", "fr"],
+      "file": "ifu-01234567890123-generic.pdf"
+    }
+  ],
+  "notices": [
+    {
+      "gtin": "01234567890123",
+      "serial": "ABC123",
+      "message": "This device batch has a safety notice."
+    },
+    {
+      "gtin": "01234567890123",
+      "serial": "*",
+      "message": "General notice for this device type."
+    }
+  ]
+}
