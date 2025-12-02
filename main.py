@@ -100,3 +100,4 @@ async def download_ifu(lang: str, filename: str):
 @app.get("/")
 async def root():
     return RedirectResponse(url="/ifu/01/01234567890123/21/ABC123")
+
